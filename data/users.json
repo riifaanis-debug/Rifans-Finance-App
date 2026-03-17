@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1773688343541",
+    "fullName": "ريفانس المالية",
+    "email": "rifans.finance@gmail.com",
+    "role": "user",
+    "createdAt": "2026-03-16T19:12:23.541Z"
+  },
+  {
+    "id": "1773710531922",
+    "fullName": "ماجد عامر السفياني",
+    "email": "1072355157@rifans.local",
+    "phone": "0563042475",
+    "national_id": "1072355157",
+    "role": "user",
+    "createdAt": "2026-03-17T01:22:11.922Z",
+    "nationalId": "1072355157",
+    "mobile": "0563042475",
+    "firstName": "ماجد",
+    "middleName": "عامر",
+    "lastName": "السفياني",
+    "age": "25",
+    "jobStatus": "متقاعد",
+    "region": "مكة المكرمة",
+    "city": "الطائف",
+    "bank": "البنك الأهلي السعودي (SNB)",
+    "fileNumber": "RF-20260317-1723"
+  }
+]
